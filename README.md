@@ -1,8 +1,8 @@
 # 快柠檬最新官网
-> 更新于: 2026-11-05
+> 更新于: 2026-12-18
 
 - 最新官网: <https://fastlem.org/>
-- 永久域名: [falemon.com](https://lem688.org/)
+- 永久域名: [falemon.com](https://l7m.org/)
 - 客服邮箱: kefu@falemon.com
 - 电报群组: <https://t.me/falemon_group>
 - 服务状态: <https://falemon.statuspage.io/>
